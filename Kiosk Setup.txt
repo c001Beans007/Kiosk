@@ -1,0 +1,31 @@
+$AdminPwd = Read-Host -AsSecureString
+New-LocalUser -Name "svc-kiosk_adm" -Password $AdminPwd -FullName "Kiosk Admin" -Description "Backup Kiosk Administrator" -PasswordNeverExpires -AccountNeverExpires
+Add-LocalGroupMember -Group "Administrators" -Member "svc-kiosk_adm";
+
+Get-LocalGroupMember -Group "Administrators"; #Verify Admin Group Membership
+
+D$pJzK10sk!216
+
+Ethernet adapter Ethernet:
+   Connection-specific DNS Suffix  . : ad.perofamilyfarms.com
+   IPv4 Address. . . . . . . . . . . : 192.168.1.135
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.1.1
+
+pc-dash-1\svc-kiosk_adm
+
+The TV link opens (pero-dock-tv.icysand-e12e06b1.eastus.azurecontainerapps.io)
+
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+                                                                                                                                                                                                                                                Dock Monitor TV kiosk - PC-DASH-1                                                                                                                                                                                                               Checks
+  OK    Windows edition: Professional
+  OK    Windows 11 (build 26300)
+  OK    Microsoft Edge is installed
+  OK    The TV link opens (pero-dock-tv.icysand-e12e06b1.eastus.azurecontainerapps.io)
+  OK    Network: Ethernet cable
+
+This turns PC-DASH-1 into the Dock Monitor TV. After a restart it opens only the TV page.
+To get back in, press Ctrl+Alt+Del and sign in with an administrator account, so make sure
+you know that account's password (you are PC-DASH-1\setup now).
+Set up this PC? Type YES:
