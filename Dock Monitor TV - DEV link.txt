@@ -1,0 +1,21 @@
+Dock Monitor TV - DEV (pero-dock-tv), created 11/12/2026
+Screen name: dev-test
+
+TV link (Delray, rotates Doors, Receiving, Shipping, Yard):
+https://pero-dock-tv.icysand-e12e06b1.eastus.azurecontainerapps.io/?key=8508a9c98876bc0a196ce1b8ec83ce7c07b1f3ef&plant=DELRAY
+
+One page only (Doors):
+https://pero-dock-tv.icysand-e12e06b1.eastus.azurecontainerapps.io/?key=8508a9c98876bc0a196ce1b8ec83ce7c07b1f3ef&plant=DELRAY&pages=O
+
+Options you can add to the link:
+  &plant=Hanover        any dbo.Plants code or location name
+  &pages=O,R,S,Y,C      O Doors, R Receiving, S Shipping, Y Yard, C Truck Status
+  &secs=30              least time on each page
+  &speed=60             scroll speed on a long page (pixels a second)
+  &zoom=1.5             fixed zoom instead of fit-to-screen
+
+Anyone with the link can view (read only). To lock a screen out, change or remove
+its key in the container's dock-display-keys secret.
+
+KEY=8508a9c98876bc0a196ce1b8ec83ce7c07b1f3ef
+FSK=3ce22b3cf7eb2a1ac654ae1f15cfe4d043e87e45b6ffd14816cd3b3dac9697a3
