@@ -29,3 +29,25 @@ This turns PC-DASH-1 into the Dock Monitor TV. After a restart it opens only the
 To get back in, press Ctrl+Alt+Del and sign in with an administrator account, so make sure
 you know that account's password (you are PC-DASH-1\setup now).
 Set up this PC? Type YES:
+
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+                                                                                                                                                                                                                                                Dock Monitor TV kiosk - PC-DASH-1                                                                                                                                                                                                               Checks                                                                                                                    OK    Windows edition: Professional
+  OK    Windows 11 (build 26300)
+  OK    Microsoft Edge is installed
+  OK    The TV link opens (pero-dock-tv.icysand-e12e06b1.eastus.azurecontainerapps.io)
+  OK    Network: Ethernet cable
+
+This turns PC-DASH-1 into the Dock Monitor TV. After a restart it opens only the TV page.
+To get back in, press Ctrl+Alt+Del and sign in with an administrator account, so make sure
+you know that account's password (you are PC-DASH-1\setup now).
+Set up this PC? Type YES: YES
+
+Setting up
+  OK    Start page saved
+  OK    Sleep, screen-off and hibernate are off; time zone is Eastern Standard Time
+  OK    Windows updates install around 2 AM, with no pop-ups
+  OK    Restarts every night at 03:30
+  OK    Kiosk mode is on (account: Dock Monitor TV)
+
+Done. Delete tv-link.txt from this PC and the USB stick, then restart.
